@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Alegra Formulario</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <section>
+      <label class="titulo">opiniones sobre producto Alegra<br></label>
+      
+      <label for="nombres">nombre de usuario:</label>
+      <input type="text" id="Nombre_Usuario" placeholder="Ingrese su Nombre"><br>
+      
+      <label for="CampoComentario">Ingrese su comenatrio:</label><br>
+      <textarea id="Comentario" placeholder="ejemplo: El serivicio cumple..."></textarea><br>
+      
+      <label for="servicios">Servicios:</label><br>
+      <select id="Producto">
+         <option value="opcion_vacia">-</option>
+         <option value="Alegra_POS">Alegra POS</option>
+         <option value="Alegra_Contabilidad">Alegra Contabilidad</option>
+         <option value="Alegra_Nómina">Alegra Nómina</option>
+      </select><br>
+      
+      <button onclick="registrar_opinion()">enviar</button>
+   </section>
+   <script src="registros.js"></script>
+</body>
+</html>
